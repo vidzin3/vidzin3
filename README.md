@@ -58,5 +58,6 @@ Here are some ideas to get you started:
 ![](https://github-readme-stats.vercel.app/api?username=vidzin3&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=vidzin3&theme=dark&hide_border=false)<br/>
 -->
-# Contribute
+<!--# Contribute
 ![Metrics](/metrics.plugin.isocalendar.fullyear.svg)
+-->
